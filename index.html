@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Два варианта жилья в Колашине на 30 декабря — 2 января">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Колашин на Новый год</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500&family=Golos+Text:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: один длинный разбор — шапка, два варианта друг под другом (у каждого свои цифры и своя галерея), сравнение, что решаем */
+:root {
+  --bg:#f5f7f8; --panel:#ffffff; --fg:#141a1e; --muted:#5b6670; --line:#dde3e8;
+  --soft:#eaeff2; --cold:#2d5f8c; --ember:#c94f18; --green:#2a6a4e;
+  --display:'Oswald', 'Helvetica Neue', sans-serif;
+  --body:'Golos Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:#0d1215; --panel:#151c21; --fg:#e9eef2; --muted:#95a2ac; --line:#26313a;
+    --soft:#1a2329; --cold:#7fb2df; --ember:#ff8a4c; --green:#6cc79b; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:#0d1215; --panel:#151c21; --fg:#e9eef2; --muted:#95a2ac; --line:#26313a;
+  --soft:#1a2329; --cold:#7fb2df; --ember:#ff8a4c; --green:#6cc79b; color-scheme:dark;
+}
+
+body { background:var(--bg); color:var(--fg); font-family:var(--body); font-size:16px; line-height:1.6; }
+.wrap { max-width:1080px; margin:0 auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:0 64px; }
+h1,h2,h3 { font-family:var(--display); font-weight:400; text-wrap:balance; margin:0; letter-spacing:.01em; }
+h1 { font-size:clamp(2.1rem,6vw,3.4rem); line-height:1.05; text-transform:uppercase; }
+h2 { font-size:clamp(1.5rem,3.6vw,2.1rem); line-height:1.1; }
+h3 { font-size:1.05rem; font-weight:500; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+p { margin:0; max-width:64ch; }
+a { color:var(--cold); }
+b, strong { font-weight:600; }
+.num { font-variant-numeric:tabular-nums; }
+
+/* шапка */
+header.top { display:flex; flex-direction:column; gap:14px; padding-block:40px 30px; border-bottom:2px solid var(--fg); }
+.eyebrow { font-family:var(--display); font-weight:300; text-transform:uppercase; letter-spacing:.22em; font-size:.8rem; color:var(--muted); }
+.who { display:flex; flex-wrap:wrap; gap:8px; }
+.who span { background:var(--soft); border:1px solid var(--line); border-radius:999px; padding:4px 12px; font-size:.86rem; }
+
+/* блок варианта */
+section.opt { padding-block:46px; border-bottom:1px solid var(--line); display:flex; flex-direction:column; gap:26px; }
+.opt-head { display:flex; flex-wrap:wrap; align-items:flex-end; gap:16px 28px; justify-content:space-between; }
+.opt-id { font-family:var(--display); font-size:.78rem; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); display:block; margin-bottom:6px; }
+.price { font-family:var(--display); font-size:clamp(2rem,5vw,2.8rem); line-height:1; white-space:nowrap; }
+.price small { display:block; font-family:var(--body); font-size:.82rem; letter-spacing:0; color:var(--muted); margin-top:6px; }
+
+.hero { width:100%; aspect-ratio:16/9; max-width:100%; object-fit:cover; border-radius:3px; display:block; background:var(--soft); }
+
+.facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); }
+.facts div { background:var(--panel); padding:14px 16px; min-width:0; }
+.facts dt { font-size:.74rem; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:5px; }
+.facts dd { margin:0; font-size:.97rem; }
+.facts .hot dd { color:var(--ember); font-weight:600; }
+
+.cols { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+.cols > div { min-width:0; }
+@media (max-width:720px) { .cols { grid-template-columns:1fr; } }
+.minus li { margin-bottom:7px; }
+ul { margin:10px 0 0; padding-left:1.1em; }
+
+/* галерея */
+.gal { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:6px; }
+.shot { margin:0; position:relative; cursor:zoom-in; }
+.shot img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; background:var(--soft); border-radius:2px; }
+.shot figcaption { position:absolute; left:0; bottom:0; background:rgba(10,14,16,.78); color:#fff; font-size:.72rem; padding:3px 8px; border-radius:0 2px 0 2px; }
+
+/* выделенная карточка */
+.flag { display:flex; gap:18px; align-items:center; background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--ember); padding:14px; }
+.flag img { width:116px; height:116px; object-fit:cover; flex:none; cursor:zoom-in; }
+.flag p { font-size:.94rem; }
+@media (max-width:520px) { .flag { flex-direction:column; align-items:flex-start; } .flag img { width:100%; height:200px; } }
+
+/* сравнение */
+.tbl { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:.95rem; min-width:520px; }
+th, td { text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:.78rem; letter-spacing:.1em; color:var(--muted); }
+td:first-child { color:var(--muted); }
+.win { color:var(--green); font-weight:600; }
+
+/* финал */
+.ask { background:var(--panel); border:1px solid var(--line); padding:24px; display:flex; flex-direction:column; gap:12px; }
+.deadline { font-family:var(--display); font-size:1.3rem; color:var(--ember); }
+footer { color:var(--muted); font-size:.84rem; padding-top:26px; }
+
+/* лайтбокс */
+#lb { position:fixed; inset:0; background:rgba(8,11,13,.94); display:flex; align-items:center; justify-content:center; z-index:50; }
+#lb img { max-width:94vw; max-height:88vh; object-fit:contain; }
+#lb button { position:absolute; background:rgba(255,255,255,.12); color:#fff; border:0; font-size:1.6rem; line-height:1; padding:12px 17px; cursor:pointer; border-radius:3px; font-family:var(--body); }
+#lbPrev { left:14px; } #lbNext { right:14px; } #lbClose { top:14px; right:14px; font-size:1.1rem; }
+#lbCount { position:absolute; bottom:16px; left:50%; transform:translateX(-50%); color:#cdd6dc; font-size:.84rem; }
+@media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <span class="eyebrow">30 декабря 2026 — 2 января 2027 · три ночи</span>
+  <h1>Колашин<br>на Новый год</h1>
+  <p>Два варианта, оба свободны и оба наши, если скажем «да». Выбрать нужно один. Ниже — цена, спальные места, печка и все фотографии с Booking, чтобы можно было посмотреть, а не верить на слово.</p>
+  <div class="who">
+    <span>9 человек</span><span>6 взрослых</span><span>дети 8, 11 и 8</span><span>возможен десятый взрослый</span>
+  </div>
+</header>
+
+<section class="opt">
+  <div class="opt-head">
+    <div>
+      <span class="opt-id">Вариант А · забронирован</span>
+      <h2>Molika Forest House</h2>
+      <p style="color:var(--muted);font-size:.95rem">Два отдельных дома-шалаша на склоне над Колашином, рядом с ботаническим садом</p>
+    </div>
+    <div class="price"><span class="num">1244,70 €</span><small>за всё · <span class="num">138 €</span> с человека</small></div>
+  </div>
+
+  <img class="hero" src="img/molika/24.jpg" alt="Дом Molika снаружи">
+
+  <dl class="facts">
+    <div><dt>Спальных мест</dt><dd>10 на два дома</dd></div>
+    <div class="hot"><dt>Печка на дровах</dt><dd>есть, в доме</dd></div>
+    <div><dt>Ванных</dt><dd>две — по одной на дом</dd></div>
+    <div><dt>До центра города</dt><dd>3 мин на машине, 15 пешком</dd></div>
+    <div><dt>До подъёмников</dt><dd>9 мин до 1450, 27 до 1600</dd></div>
+    <div><dt>Оценка на Booking</dt><dd class="num">9,8 из 10 · 141 отзыв</dd></div>
+    <div><dt>Гриль и костёр</dt><dd>мангал есть, костёр запрещён</dd></div>
+  </dl>
+
+  <div class="flag">
+    <img src="img/molika/54.jpg" alt="Печка в доме Molika" data-gal="molika" data-i="53">
+    <p>Печка настоящая, чугунная, с живым огнём на фото из галереи. Это был пункт номер один, и он закрыт.</p>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h3>В чём суть</h3>
+      <p style="margin-top:10px">Два современных дома-шалаша с огромными треугольными окнами в пол, светлая сосна внутри, кухни, террасы с видом в долину. Стоит на склоне выше города: до булочной, аптеки и ресторана можно дойти ногами, машина нужна только до подъёмников. Бронь уже стоит, деньги не списаны.</p>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps?q=42.819076,19.527681" target="_blank" rel="noopener">Посмотреть на карте</a></p>
+    </div>
+    <div>
+      <h3>Что не идеально</h3>
+      <ul class="minus">
+        <li>Соседи рядом: в радиусе 200 метров 41 строение. Место зелёное и приятное, но это склон с домами, а не поляна в лесу.</li>
+        <li>Две двуспальные кровати на три пары. Третьей паре достаются односпальные или диван.</li>
+        <li>Две ванные на девятерых, по одной в каждом доме.</li>
+        <li>Костёр разводить нельзя: хозяин написал 29 ноября, что в их части посёлка запрет — рядом сосновый бор и ботанический сад, с которым граничит участок. Мангал есть.</li>
+        <li>Оплата только наличными на месте.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Все фотографии · 57</h3>
+  <div class="gal" data-gal="molika">
+<figure class="shot"><img loading="lazy" src="img/molika/01.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/02.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/03.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/04.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/05.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/06.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/07.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/08.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/09.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/10.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/11.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/12.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/13.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/14.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/15.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/16.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/17.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/18.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/19.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/20.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/21.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/22.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/23.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/24.jpg" alt=""><figcaption>дом снаружи</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/25.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/26.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/27.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/28.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/29.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/30.jpg" alt=""><figcaption>вид зимой</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/31.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/32.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/33.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/34.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/35.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/36.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/37.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/38.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/39.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/40.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/41.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/42.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/43.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/44.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/45.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/46.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/47.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/48.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/49.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/50.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/51.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/52.jpg" alt=""><figcaption>второй дом</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/53.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/54.jpg" alt=""><figcaption>печка</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/55.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/56.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/molika/57.jpg" alt=""></figure>
+  </div>
+</section>
+
+<section class="opt">
+  <div class="opt-head">
+    <div>
+      <span class="opt-id">Вариант Б · хозяин держит для нас</span>
+      <h2>Ethno Village Long Story</h2>
+      <p style="color:var(--muted);font-size:.95rem">Три одинаковых домика в лесу у ручья, в Црквине; нам нужны два</p>
+    </div>
+    <div class="price"><span class="num">930 €</span><small>за два домика · <span class="num">103 €</span> с человека</small></div>
+  </div>
+
+  <img class="hero" src="img/longstory/01.jpg" alt="Домики Long Story вечером">
+
+  <dl class="facts">
+    <div><dt>Спальных мест</dt><dd>6 в домике, 12 на два</dd></div>
+    <div class="hot"><dt>Печка на дровах</dt><dd>в каждом домике</dd></div>
+    <div><dt>Ванных</dt><dd>две — своя в каждом домике</dd></div>
+    <div><dt>До центра города</dt><dd>10 мин на машине</dd></div>
+    <div><dt>До подъёмников</dt><dd>17 мин до 1450, 36 до 1600</dd></div>
+    <div><dt>Оценка на Booking</dt><dd class="num">9,5 из 10 · 154 отзыва</dd></div>
+    <div class="hot"><dt>Гриль и костёр</dt><dd>мангал, костровище, гамаки</dd></div>
+  </dl>
+
+  <div class="flag">
+    <img src="img/longstory/stove.jpg" alt="Печка в домике Long Story" data-gal="longstory" data-i="0">
+    <p>В галерее Booking печки нет ни на одном кадре, поэтому спросили хозяина напрямую. Бошко сходил и снял её сам: топится, за окном снег, рядом ёлка. Снимок от 29 ноября.</p>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h3>В чём суть</h3>
+      <p style="margin-top:10px">Три сруба-шалаша стоят на поляне в буковом лесу, рядом ручей, костровище и гамак. В каждом домике две спальни наверху — двуспальная и две односпальные — плюс раскладной диван внизу, своя кухня, своя ванная и своя печка. Соседей нет: в радиусе 200 метров всего четыре строения, и три из них — эти самые домики.</p>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps?q=42.799442,19.458306" target="_blank" rel="noopener">Посмотреть на карте</a></p>
+    </div>
+    <div>
+      <h3>Что не идеально</h3>
+      <ul class="minus">
+        <li>Вдоль домиков идёт автомобильная дорога. Лес лесом, но машины рядом.</li>
+        <li>За всем нужно ехать: хлеб, аптека, ресторан, прокат — десять минут на машине в одну сторону.</li>
+        <li>Двуспальных кроватей всё равно две. Третий домик стоил бы 1400 € за все три, и тогда у каждой пары своя спальня.</li>
+        <li>Бронь только напрямую у хозяина, не через Booking. Условия отмены и предоплату ещё уточняем.</li>
+        <li>Дальше от подъёмников: 17 и 36 минут против 9 и 27.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Все фотографии · 32</h3>
+  <div class="gal" data-gal="longstory">
+<figure class="shot"><img loading="lazy" src="img/longstory/stove.jpg" alt=""><figcaption>печка — фото хозяина, 29 ноября</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/01.jpg" alt=""><figcaption>оба домика вечером</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/02.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/03.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/04.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/05.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/06.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/07.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/08.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/09.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/10.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/11.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/12.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/13.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/14.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/15.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/16.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/17.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/18.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/19.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/20.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/21.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/22.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/23.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/24.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/25.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/26.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/27.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/28.jpg" alt=""><figcaption>ручей</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/29.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/30.jpg" alt=""></figure>
+<figure class="shot"><img loading="lazy" src="img/longstory/31.jpg" alt=""><figcaption>костровище</figcaption></figure>
+  </div>
+</section>
+
+<section class="opt" style="border-bottom:none">
+  <h2>Если коротко</h2>
+  <div class="tbl">
+  <table>
+    <tr><th></th><th>Molika</th><th>Long Story</th></tr>
+    <tr><td>Цена за всё</td><td class="num">1244,70 €</td><td class="num win">930 €</td></tr>
+    <tr><td>С человека</td><td class="num">138 €</td><td class="num win">103 €</td></tr>
+    <tr><td>Спальных мест</td><td class="num">10</td><td class="num win">12</td></tr>
+    <tr><td>Печка</td><td>есть</td><td>есть, в каждом домике</td></tr>
+    <tr><td>Вокруг</td><td>зелёный склон над городом, соседние дома</td><td class="win">буковый лес и ручей, вдоль домиков дорога</td></tr>
+    <tr><td>Гриль и костёр</td><td>мангал есть, костёр запрещён</td><td class="win">мангал, костровище, гамаки</td></tr>
+    <tr><td>До города</td><td class="win">3 мин, можно пешком</td><td>10 мин на машине</td></tr>
+    <tr><td>До подъёмников</td><td class="win">9 и 27 мин</td><td>17 и 36 мин</td></tr>
+    <tr><td>Отмена</td><td class="win">бесплатно до 15 декабря</td><td>пока не знаем</td></tr>
+  </table>
+  </div>
+  <p>Зелени больше у Long Story: он стоит в буковом лесу у ручья, хотя вдоль домиков и проходит дорога. Molika тоже в приятном зелёном месте, но это склон над городом, и соседские дома рядом. К этому добавьте деньги и мелочи: Long Story дешевле на <span class="num">315 €</span>, мест в нём двенадцать вместо десяти, и там есть костровище с мангалом — 31 декабря можно выйти к огню, а в Molika костёр запрещён из-за соснового бора рядом. За Molika — близость ко всему, подтверждённая бронь и бесплатная отмена до 15 декабря.</p>
+</section>
+
+<div class="ask">
+  <h3 style="color:var(--fg)">Что нужно от вас</h3>
+  <p>Посмотрите фотографии и скажите, какой вариант. <span class="deadline">Решить надо до 10 декабря</span> — 15-го у Molika заканчивается бесплатная отмена, и после этого деньги за неё уже не вернуть.</p>
+</div>
+
+<footer>Фотографии — с Booking.com, кроме снимка печки Long Story: его прислал хозяин 29 ноября. Цены и даты проверены 29 ноября 2026 года. Расстояния — на машине по дорогам.</footer>
+
+</div>
+
+<script>
+(function () {
+  var groups = {};
+  document.querySelectorAll('.gal').forEach(function (g) {
+    groups[g.dataset.gal] = Array.prototype.map.call(g.querySelectorAll('img'), function (im) { return im.getAttribute('src'); });
+  });
+  var cur = null, idx = 0, lb = null;
+
+  function build() {
+    lb = document.createElement('div');
+    lb.id = 'lb';
+    lb.innerHTML = '<img alt=""><button id="lbPrev" aria-label="Предыдущее">‹</button>' +
+                   '<button id="lbNext" aria-label="Следующее">›</button>' +
+                   '<button id="lbClose" aria-label="Закрыть">Закрыть</button><div id="lbCount"></div>';
+    document.body.appendChild(lb);
+    lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+    lb.querySelector('#lbClose').addEventListener('click', close);
+    lb.querySelector('#lbPrev').addEventListener('click', function () { step(-1); });
+    lb.querySelector('#lbNext').addEventListener('click', function () { step(1); });
+  }
+  function show() {
+    if (!lb) build();
+    lb.hidden = false;
+    lb.querySelector('img').src = groups[cur][idx];
+    lb.querySelector('#lbCount').textContent = (idx + 1) + ' / ' + groups[cur].length;
+  }
+  function close() { if (lb) lb.hidden = true; }
+  function step(d) { idx = (idx + d + groups[cur].length) % groups[cur].length; show(); }
+
+  document.querySelectorAll('.gal').forEach(function (g) {
+    g.addEventListener('click', function (e) {
+      var fig = e.target.closest('.shot');
+      if (!fig) return;
+      cur = g.dataset.gal;
+      idx = Array.prototype.indexOf.call(g.querySelectorAll('.shot'), fig);
+      show();
+    });
+  });
+  document.querySelectorAll('.flag img').forEach(function (im) {
+    im.addEventListener('click', function () { cur = im.dataset.gal; idx = parseInt(im.dataset.i, 10); show(); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!lb || lb.hidden) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+  });
+})();
+</script>
+
+</body>
+</html>
